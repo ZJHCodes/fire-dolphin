@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 64" fill="none">
+  <title>Fire Dolphin wordmark — light bg</title>
+  <defs>
+    <linearGradient id="fd-em-l" x1="32" y1="10" x2="32" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5B82E"></stop>
+      <stop offset=".55" stop-color="#FF6B35"></stop>
+      <stop offset="1" stop-color="#8F2808"></stop>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 4) scale(0.9)">
+    <path d="M32 4 C 32 16, 52 22, 52 38 C 52 51.25, 43.05 60, 32 60 C 20.95 60, 12 51.25, 12 38 C 12 27, 22 23, 26 16 C 28 12, 30 8, 32 4 Z" fill="url(#fd-em-l)"></path>
+    <path d="M36 32 C 40 32, 42 36, 40 40 C 38 44, 32 44, 30 40" stroke="#F7F3EC" stroke-width="2.5" stroke-linecap="round" fill="none"></path>
+  </g>
+  <text x="72" y="42" font-family="&#39;Space Grotesk&#39;, system-ui, sans-serif" font-size="28" font-weight="500" letter-spacing="-0.02em" fill="#07111F">Fire<tspan font-weight="700" fill="#F04E1A">Dolphin</tspan></text>
+</svg>
