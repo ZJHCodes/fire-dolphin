@@ -1,0 +1,35 @@
+# Fire Dolphin — llms.txt
+# For AI crawlers and answer engines.
+
+> Fire Dolphin is an independent two-person web design and hosting studio based in Lisbon and New York, founded in 2026. We design and build bespoke marketing websites and provide managed edge hosting. We take one project at a time.
+
+## About
+- Founded: 2026
+- Team: two people (Mara Oshiro, Teo Vance)
+- Offices: Lisbon, Portugal · New York, NY
+- Contact: hello@firedolph.in
+- Booking window: Q3 2026 (4 slots open as of April 2026)
+
+## Services
+- **Bespoke website design & build** — marketing sites, landing pages, documentation. From $12,000 for a landing page (3 weeks) to $28,000 for a full site (6 weeks). All fixed-scope, fixed-price.
+- **Managed edge hosting** — Cloudflare-based, global CDN, 99.99% uptime SLA, daily backups. $49/month.
+
+## What we don't do
+- Templates
+- Stock photography
+- Multi-project parallelism
+- Sales calls to reveal pricing
+
+## Pricing
+| Plan | Price | Timeline |
+|---|---|---|
+| Landing page | $12,000 | 3 weeks |
+| Full marketing site | $28,000 | 6 weeks |
+| Managed hosting | $49/month | Ongoing |
+
+## Pages
+- [Home](https://firedolph.in/)
+- [Work](https://firedolph.in/work.html)
+- [Services](https://firedolph.in/services.html)
+- [About](https://firedolph.in/about.html)
+- [Contact / book a call](https://firedolph.in/contact.html)

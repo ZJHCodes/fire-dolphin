@@ -1,0 +1,293 @@
+/* ============================================================
+   Fire Dolphin — Colors & Type
+   Technically sharp, fire-forward, deep-ocean backdrop.
+   ============================================================ */
+
+/* -----------------------------
+   FONTS
+   ----------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* NOTE: Primary display face is Space Grotesk (Google Fonts).
+   This is a stand-in for a future custom/licensed face if Fire
+   Dolphin decides to upgrade (e.g. Satoshi, PP Neue Machina).
+   Flagged substitution — see README. */
+
+:root {
+  /* ============================================================
+     COLOR — BASE
+     Ocean-midnight ground, molten-ember accent.
+     ============================================================ */
+
+  /* Ground (near-black ocean) */
+  --ground-900: #07111f;   /* app background — deepest */
+  --ground-800: #0a1628;   /* canvas / section bg */
+  --ground-700: #101f36;   /* elevated surface */
+  --ground-600: #162947;   /* card / panel bg */
+  --ground-500: #1f365a;   /* hover surface */
+  --ground-400: #2a4672;   /* borders — strong */
+  --ground-300: #3d5a87;   /* borders — subtle */
+
+  /* Foreground (warm-cool off-whites) */
+  --fg-50:  #f7f3ec;       /* highest emphasis text */
+  --fg-100: #ebe3d4;       /* high emphasis */
+  --fg-200: #c9bfaa;       /* body text on dark */
+  --fg-300: #8a8575;       /* secondary text */
+  --fg-400: #5a5a52;       /* tertiary / disabled */
+
+  /* Ember (primary accent — fire) */
+  --ember-50:  #fff4ec;
+  --ember-100: #ffddc2;
+  --ember-200: #ffb687;
+  --ember-300: #ff8c4a;
+  --ember-400: #ff6b35;    /* PRIMARY — molten orange */
+  --ember-500: #f04e1a;    /* pressed */
+  --ember-600: #c93a12;    /* deep */
+  --ember-700: #8f2808;
+
+  /* Flare (secondary accent — sunflare yellow) */
+  --flare-300: #ffe08a;
+  --flare-400: #ffd166;    /* highlight */
+  --flare-500: #f5b82e;
+
+  /* ============================================================
+     COLOR — SEMANTIC
+     ============================================================ */
+  --bg:            var(--ground-900);
+  --bg-elevated:   var(--ground-800);
+  --surface:       var(--ground-700);
+  --surface-hover: var(--ground-500);
+  --panel:         var(--ground-600);
+
+  --border:        var(--ground-400);
+  --border-subtle: var(--ground-300);
+  --border-hairline: color-mix(in oklab, var(--ground-300) 40%, transparent);
+
+  --fg1: var(--fg-50);     /* headings */
+  --fg2: var(--fg-100);    /* body */
+  --fg3: var(--fg-200);    /* long-form body on dark */
+  --fg4: var(--fg-300);    /* meta / secondary */
+  --fg5: var(--fg-400);    /* tertiary */
+
+  --accent:        var(--ember-400);
+  --accent-hover:  var(--ember-300);
+  --accent-press:  var(--ember-500);
+  --accent-ink:    #1a0a02;   /* text on ember */
+  --highlight:     var(--flare-400);
+
+  --success: #3ddc84;
+  --warning: var(--flare-500);
+  --danger:  #ff4d4d;
+  --info:    #7cc4ff;
+
+  /* Glow — signature treatment */
+  --glow-ember: 0 0 0 1px rgba(255,107,53,.35),
+                0 8px 40px -8px rgba(255,107,53,.45),
+                0 0 80px -20px rgba(255,107,53,.6);
+  --glow-ember-soft: 0 0 60px -10px rgba(255,107,53,.35);
+  --glow-flare: 0 0 40px -8px rgba(255,209,102,.5);
+
+  /* ============================================================
+     TYPE — FAMILIES
+     ============================================================ */
+  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body:    'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ============================================================
+     TYPE — SCALE (clamp-based, fluid)
+     ============================================================ */
+  --fs-display-2xl: clamp(3.75rem, 2rem + 7vw, 8rem);     /* 60 → 128 */
+  --fs-display-xl:  clamp(3rem, 1.75rem + 5vw, 6rem);     /* 48 → 96 */
+  --fs-display-lg:  clamp(2.5rem, 1.5rem + 3.5vw, 4.5rem);/* 40 → 72 */
+  --fs-h1:          clamp(2rem, 1.25rem + 2.5vw, 3.25rem);/* 32 → 52 */
+  --fs-h2:          clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem);
+  --fs-h3:          clamp(1.25rem, 1rem + .8vw, 1.625rem);
+  --fs-h4:          1.125rem;
+  --fs-body-lg:     1.125rem;
+  --fs-body:        1rem;
+  --fs-body-sm:     0.9375rem;
+  --fs-caption:     0.8125rem;
+  --fs-micro:       0.6875rem;  /* eyebrow / uppercase labels */
+
+  --lh-tight:  1.02;
+  --lh-snug:   1.15;
+  --lh-normal: 1.5;
+  --lh-relaxed:1.65;
+
+  --tracking-tight:   -0.03em;  /* display */
+  --tracking-snug:    -0.015em; /* headings */
+  --tracking-normal:  0;
+  --tracking-wide:    0.08em;   /* eyebrow */
+  --tracking-widest:  0.16em;   /* micro labels */
+
+  --fw-light:   300;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  /* ============================================================
+     SPACING — 4px base
+     ============================================================ */
+  --sp-0: 0;
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+
+  /* ============================================================
+     RADII
+     Sharp by default. Larger radii reserved for soft containers.
+     ============================================================ */
+  --r-0:   0;
+  --r-xs:  2px;
+  --r-sm:  4px;
+  --r-md:  8px;
+  --r-lg:  12px;
+  --r-xl:  16px;
+  --r-2xl: 24px;
+  --r-full:999px;
+
+  /* ============================================================
+     SHADOWS / ELEVATION
+     Inner hairlines + warm outer halos.
+     ============================================================ */
+  --sh-0: none;
+  --sh-1: 0 1px 0 rgba(255,255,255,.04) inset,
+          0 1px 2px rgba(0,0,0,.4);
+  --sh-2: 0 1px 0 rgba(255,255,255,.05) inset,
+          0 4px 12px -2px rgba(0,0,0,.5),
+          0 0 0 1px rgba(255,255,255,.04);
+  --sh-3: 0 1px 0 rgba(255,255,255,.06) inset,
+          0 12px 32px -8px rgba(0,0,0,.6),
+          0 0 0 1px rgba(255,255,255,.05);
+  --sh-4: 0 1px 0 rgba(255,255,255,.08) inset,
+          0 24px 60px -12px rgba(0,0,0,.7),
+          0 0 0 1px rgba(255,255,255,.06);
+
+  /* ============================================================
+     MOTION
+     ============================================================ */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);   /* default — snappy arrival */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1); /* tiny overshoot */
+  --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);
+
+  --dur-instant: 80ms;
+  --dur-fast:    160ms;
+  --dur-base:    240ms;
+  --dur-slow:    420ms;
+  --dur-epic:    800ms;
+}
+
+/* ============================================================
+   SEMANTIC ELEMENT STYLES
+   ============================================================ */
+html, body {
+  background: var(--bg);
+  color: var(--fg2);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  font-weight: var(--fw-regular);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg1);
+}
+h2, .h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg1);
+}
+h3, .h3 {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg1);
+}
+h4, .h4 {
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg1);
+}
+
+.display-xl {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-xl);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+.display-2xl {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-2xl);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg1);
+}
+
+p, .body {
+  font-size: var(--fs-body);
+  line-height: var(--lh-relaxed);
+  color: var(--fg3);
+}
+
+.lead {
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-relaxed);
+  color: var(--fg2);
+}
+
+.caption {
+  font-size: var(--fs-caption);
+  line-height: var(--lh-normal);
+  color: var(--fg4);
+}
+
+.eyebrow {
+  font-size: var(--fs-micro);
+  font-weight: var(--fw-medium);
+  line-height: 1;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+code, .mono {
+  font-family: var(--font-mono);
+  font-size: .9em;
+  color: var(--fg2);
+}
+
+::selection {
+  background: var(--ember-400);
+  color: var(--accent-ink);
+}
